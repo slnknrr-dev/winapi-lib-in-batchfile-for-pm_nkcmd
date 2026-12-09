@@ -9,7 +9,7 @@
 | builds | ps |
 | abi | 1 |
 
-Lists the main windows of running programs and acts on them by handle, pid or a part of the title: brings one to the front, minimizes, maximizes, closes, keeps on top, waits until it appears, sends keys. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Build: PowerShell.
+Lists the main windows of running programs and acts on them by handle, pid or a part of the title: brings one to the front, minimizes, maximizes, closes, keeps on top, waits until it appears, sends keys. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
 
 ## Install
 
@@ -39,7 +39,7 @@ call nkcmd win sendkeys "hello{ENTER}"
 
 Only the main window of each process is listed (as `Get-Process` sees it). `close` asks the window to close, like the close button. Windows wins over `activate` when another program has the focus: the window may only flash in the taskbar. The first action compiles a small helper into `%LOCALAPPDATA%\nkcmd.cli\native` once. The tests that open a window run only with `NKTEST_UI=1`.
 
-From another batch file, call it with `call nkcmd win ...`. `for /f` reads the output but loses the errorlevel; read the errorlevel from a direct `call`. An errorlevel below zero is an error of nkcmd or of the call: -1 bad arguments, -5 not supported by this build or this Windows.
+From another batch file, call it with `call nkcmd win ...`. `for /f` reads the output but loses the errorlevel; read the errorlevel from a direct `call`. An errorlevel below zero is an error of nkcmd or of the call: -1 bad arguments, -5 not supported by this Windows.
 
 ## Build and test
 

@@ -1,4 +1,5 @@
 @rem win: windows: list, activate, min, max, close, topmost, wait, keys. nkcmd package, PowerShell build, ABI 1..1
+@rem nkcmd-features: list action wait sendkeys
 @if not defined NKCMD_VER (@echo win - part of nkcmd. Install it with: nkcmd pm add win, then: nkcmd win --help>&2&@"%WinDir%\System32\cmd.exe" /D /C exit /b -1&@goto :eof)
 @set /a ".win.bad=((NKCMD_VER-1)|(1-NKCMD_VER))>>31"
 @if not "%.win.bad%" == "0" (@set ".win.bad="&@echo win: needs nkcmd ABI 1, this nkcmd has ABI %NKCMD_VER%>&2&@"%WinDir%\System32\cmd.exe" /D /C exit /b -5&@goto :eof)

@@ -9,7 +9,7 @@
 | builds | ps |
 | abi | 1 |
 
-Lists the main windows of running programs and acts on them by handle, pid or a part of the title: brings one to the front, minimizes, maximizes, closes, keeps on top, waits until it appears, sends keys. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
+Lists the main windows of running programs and acts on them by handle, pid or a part of the title: brings one to the front, minimizes, maximizes, closes, keeps on top, waits until it appears, sends keys. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile-for-sysadmin), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
 
 ## Install
 
